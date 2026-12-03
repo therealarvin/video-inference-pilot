@@ -16,6 +16,6 @@
   <h2>Potter shaping a bowl</h2>
   <p>36.27 s with FastWan and 377.17 s with full Wan. The prompt asks for the bowl to grow taller on the wheel. Both versions struggle with that action.</p>
   <video controls playsinline preload="metadata" aria-label="FastWan and full Wan on the pottery prompt" src="potter.mp4"><a href="potter.mp4">Download pottery comparison</a></video>
-  <p>Times run from a warm prompt through decoded CPU pixels. The 10.39× ratio compares two model configurations. Our incremental speedup over stock FastWan remains unmeasured. <a href="https://github.com/therealarvin/video-inference-pilot">Benchmark and model credits</a></p>
+  <p>Times run from a warm prompt through decoded CPU pixels. The 10.39× ratio compares two model configurations. In a separate same-checkpoint test, stock FastVideo exported the five-second MP4 in 25.49 s. Our original runner took 36.12 s and our BF16-decoder variant took 24.24 s. These are medians from two prompts rendered twice each. <a href="https://github.com/therealarvin/video-inference-pilot">Benchmark and model credits</a></p>
 </main>
 </html>
